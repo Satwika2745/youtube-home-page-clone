@@ -1,0 +1,27 @@
+p{
+        font-family: arial;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      body{
+        margin:0;
+        padding-top:80px;
+        padding-left:96px;
+        padding-right: 24px;
+        background-color: rgb(248,248,248);
+      }
+      .items{
+        font-size: 14px;
+        margin-bottom: 20px;
+        margin-right: 25px;
+        height:22px;
+        
+      
+      }
+      .iit , .iit1,.iit2,.iit3,.iit4,.iit5,.iit6,.iit7,.iit8,.iit9,.iit10,.iit11,.iit12,.iit13,.iit15{
+        padding-left: 10px;
+        padding-right: 11px;
+        margin-right: 12px;
+        cursor: pointer;
+        
+      }

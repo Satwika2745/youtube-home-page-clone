@@ -1,0 +1,72 @@
+
+      .thumbnail {
+        width: 100%;
+        display: block;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+      .vedio-tittle{
+        margin-top: 0;
+        font-size: 14px;
+        font-weight: 500px;
+        line-height: 20px;
+        margin-bottom: 10px;
+      }
+     
+      .vedio-stats,
+      .vedio-author{
+       display:block;
+       font-size: 12px;
+       color:rgb(96,96,96);
+      }
+      .vedio-author{
+        margin-bottom: 4px;
+      }
+    
+      .vedio-info-grid{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+      }
+      .channel-picture{
+        vertical-align: top;
+        width: 45px;
+      }
+      .vedio-info{
+        width:245px;
+        display: inline-block;
+      }
+      .profile-picture{
+        width: 36px;
+        border-radius: 40px;
+      }
+      .thumbnail-row{
+        margin-bottom: 8px;
+        position: relative;
+      }
+      .vedio-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 16px;
+        row-gap: 40px;
+      }
+      @media (max-width: 600px){
+        .vedio-grid{
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .vedio-time{
+        background-color: black;
+        color: white;
+        position: absolute;
+        bottom: 8px;
+        right:5px;
+        font-family: Roboto,arial;
+        font-size: 12px;
+        font-weight: 500;
+        padding-left: 4px;
+        padding-bottom:4px ;
+        padding-right:4px ;
+        padding-top: 4px;
+        border-radius: 2px;
+      }
